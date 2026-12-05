@@ -1,0 +1,16 @@
+# Ensure GitHub Linguist recognizes .m files as MATLAB (instead of Objective-C)
+*.m text linguist-language=MATLAB
+
+# Documentation and config text files
+*.md text
+.gitignore text
+.gitattributes text
+
+# Treat Simulink and MATLAB binary formats strictly as binary (prevents CRLF corruption)
+*.slx binary
+*.mdl binary
+*.mlx binary
+*.mat binary
+*.mlapp binary
+*.p binary
+*.fig binary

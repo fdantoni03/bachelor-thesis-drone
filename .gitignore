@@ -1,0 +1,43 @@
+# ==========================================================
+# MATLAB & Simulink
+# ==========================================================
+
+# Simulink build, cache, and code generation artifacts
+slprj/
+*.slxc
+simulink_cache.xml
+codegen/
+*_ert_rtw/
+*_grt_rtw/
+
+# Autosave and backup files
+*.asv
+*.m~
+*.autosave
+*.slx.autosave
+*.slx.r20*
+*.mdl.autosave
+*.mdl.r20*
+
+# Compiled MEX and P-code binaries
+*.mex*
+*.p
+
+# Crash dumps and temporary logs
+matlab_crash_dump.*
+*.log
+
+# MATLAB Project local/temporary caches (keep project definitions if added later)
+.SimulinkProject/
+resources/project/**/Temp*
+
+# ==========================================================
+# OS & Editor files
+# ==========================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
